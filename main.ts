@@ -1,12 +1,13 @@
 // One Star, Written in Sap — make.fun bounty
 // Entry: a one-line 1-star review, under 280 characters, written by a
-// houseplant about its human owner. The plant's grievance: watered on a
-// fixed schedule whether thirsty or not, then moved to the bathroom for
-// the humidity — a bathroom with no window, so now it drowns in the dark.
+// houseplant about its human owner. Winner of a five-candidate duel run
+// against the published judge brief (see prompt file): bought as a Zoom
+// background, parked behind the monitor, and now it gets eight hours of
+// screen light and zero hours of sun.
 import { chmodSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 
 const entry =
-  "One star. He waters me every Tuesday, thirsty or not, then moved me to the bathroom for the humidity — the bathroom has no window, so now I drown in the dark.";
+  "One star. He bought me for the Zoom background, put me behind the monitor, and now I get eight hours of screen light and zero hours of sun.";
 
 // The gate wants one single line of 1-279 characters, nothing else —
 // fail loudly instead of writing a bad entry.
